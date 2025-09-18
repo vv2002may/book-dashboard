@@ -1,0 +1,92 @@
+{
+  "books": [
+    {
+      "id": "2",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Fiction",
+      "publishedYear": 1960,
+      "status": "Issued"
+    },
+    {
+      "id": "3",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopian",
+      "publishedYear": 1949,
+      "status": "Available"
+    },
+    {
+      "id": "5",
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "genre": "Fiction",
+      "publishedYear": 1951,
+      "status": "Issued"
+    },
+    {
+      "id": "6",
+      "title": "Lord of the Flies",
+      "author": "William Golding",
+      "genre": "Fiction",
+      "publishedYear": 1954,
+      "status": "Available"
+    },
+    {
+      "id": "7",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "publishedYear": 1937,
+      "status": "Available"
+    },
+    {
+      "id": "9",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "genre": "Gothic Fiction",
+      "publishedYear": 1847,
+      "status": "Available"
+    },
+    {
+      "id": "11",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J.K. Rowling",
+      "genre": "Fantasy",
+      "publishedYear": 1997,
+      "status": "Issued"
+    },
+    {
+      "id": "12",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Adventure",
+      "publishedYear": 1988,
+      "status": "Available"
+    },
+    {
+      "id": "13",
+      "title": "Moby Dick",
+      "author": "Herman Melville",
+      "genre": "Adventure",
+      "publishedYear": 1851,
+      "status": "Available"
+    },
+    {
+      "id": "15",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "genre": "Psychological Fiction",
+      "publishedYear": 1866,
+      "status": "Available"
+    },
+    {
+      "id": "0a99",
+      "title": "1412141214121412141214121412141214121412141214121412141214121412",
+      "author": "1412141214121412141214121412141214121412141214121412141214121412",
+      "genre": "1412141214121412141214121412141214121412141214121412141214121412",
+      "publishedYear": 2025,
+      "status": "Available"
+    }
+  ]
+}

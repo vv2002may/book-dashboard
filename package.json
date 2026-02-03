@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  // 
   "scripts": {
     "dev": "vite --port 5173",
     "api": "json-server db.json -p 4000",
